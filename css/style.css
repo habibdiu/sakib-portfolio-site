@@ -1,0 +1,7 @@
+header ul{
+    list-style-type: none;
+    display: inline-block;
+    margin: 0 5px 10px;
+    border: 2px, solid, rgb(36, 11, 22);
+    border-radius: 5px;
+}
